@@ -32,15 +32,15 @@ class HostControllerAcceptanceTest {
         {
           "name": "가을 뮤직 페스티벌",
           "description": "설명",
-          "startAt": "2026-10-01T10:00:00",
-          "endAt": "2026-10-02T22:00:00",
+          "startAt": "2099-10-01T10:00:00",
+          "endAt": "2099-10-02T22:00:00",
           "region": "SEOUL",
           "locationDetail": "서울숲",
           "festivalCategory": "MUSIC",
           "stageLayout": "FRONT_STAGE",
           "ticketTypes": [
-            {"name": "일반", "description": "스탠딩석", "price": 50000, "ticketMode": "STANDING", "quantity": 100, "saleStartAt": "2026-09-01T00:00:00", "saleEndAt": "2026-09-30T23:59:59"},
-            {"name": "VIP", "price": 120000, "ticketMode": "STANDING", "quantity": 20, "saleStartAt": "2026-09-01T00:00:00", "saleEndAt": "2026-09-30T23:59:59"}
+            {"name": "일반", "description": "스탠딩석", "price": 50000, "ticketMode": "STANDING", "quantity": 100, "saleStartAt": "2099-09-01T00:00:00", "saleEndAt": "2099-09-30T23:59:59"},
+            {"name": "VIP", "price": 120000, "ticketMode": "STANDING", "quantity": 20, "saleStartAt": "2099-09-01T00:00:00", "saleEndAt": "2099-09-30T23:59:59"}
           ]
         }""";
 
@@ -94,14 +94,14 @@ class HostControllerAcceptanceTest {
         String body = """
                 {
                   "name": "가을 뮤직 페스티벌",
-                  "startAt": "2026-10-01T10:00:00",
-                  "endAt": "2026-10-02T22:00:00",
+                  "startAt": "2099-10-01T10:00:00",
+                  "endAt": "2099-10-02T22:00:00",
                   "region": "SEOUL",
                   "locationDetail": "서울숲",
                   "festivalCategory": "MUSIC",
                   "stageLayout": "FRONT_STAGE",
                   "ticketTypes": [
-                    {"name": "일반", "price": 50000, "quantity": 0, "saleStartAt": "2026-09-01T00:00:00", "saleEndAt": "2026-09-30T23:59:59"}
+                    {"name": "일반", "price": 50000, "quantity": 0, "saleStartAt": "2099-09-01T00:00:00", "saleEndAt": "2099-09-30T23:59:59"}
                   ]
                 }""";
 
@@ -226,8 +226,8 @@ class HostControllerAcceptanceTest {
         String body = """
                 {
                   "name": "가을 뮤직 페스티벌",
-                  "startAt": "2026-10-01T10:00:00",
-                  "endAt": "2026-10-02T22:00:00",
+                  "startAt": "2099-10-01T10:00:00",
+                  "endAt": "2099-10-02T22:00:00",
                   "region": "SEOUL",
                   "locationDetail": "서울숲",
                   "festivalCategory": "MUSIC",
@@ -246,8 +246,8 @@ class HostControllerAcceptanceTest {
                       },
                       "positionRow": 1,
                       "positionCol": 1,
-                      "saleStartAt": "2026-09-01T00:00:00",
-                      "saleEndAt": "2026-09-30T23:59:59"
+                      "saleStartAt": "2099-09-01T00:00:00",
+                      "saleEndAt": "2099-09-30T23:59:59"
                     }
                   ]
                 }""";
@@ -269,8 +269,8 @@ class HostControllerAcceptanceTest {
         String body = """
                 {
                   "name": "가을 뮤직 페스티벌",
-                  "startAt": "2026-10-01T10:00:00",
-                  "endAt": "2026-10-02T22:00:00",
+                  "startAt": "2099-10-01T10:00:00",
+                  "endAt": "2099-10-02T22:00:00",
                   "region": "SEOUL",
                   "locationDetail": "서울숲",
                   "festivalCategory": "MUSIC",
@@ -283,8 +283,8 @@ class HostControllerAcceptanceTest {
                       "seatLayout": {
                         "rows": [{"seatCount": 10, "excludedSeats": []}]
                       },
-                      "saleStartAt": "2026-09-01T00:00:00",
-                      "saleEndAt": "2026-09-30T23:59:59"
+                      "saleStartAt": "2099-09-01T00:00:00",
+                      "saleEndAt": "2099-09-30T23:59:59"
                     }
                   ]
                 }""";
